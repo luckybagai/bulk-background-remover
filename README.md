@@ -2,6 +2,8 @@
 
 [luckybagai.com](https://luckybagai.com/) puts product photos on a white background, sized for marketplaces such as Poshmark and eBay. The photos never leave your device. This page explains how that works and how you can check it yourself.
 
+The same tool is also a free Chrome extension, and it works with Wi-Fi off: https://chromewebstore.google.com/detail/ompbehgjfpollclblmpjbjdddkhkajio
+
 ## What happens to a photo
 
 1. You choose photos. The browser reads them from your disk. Nothing is sent anywhere.
